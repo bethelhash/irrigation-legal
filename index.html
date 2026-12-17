@@ -2,9 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Irrigation Hydraulics — Privacy Policy &amp; Terms</title>
-<meta name="description" content="Privacy policy and terms of service for the Irrigation Hydraulics Android app by AXIOM Infra.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09110E">
+<meta name="apple-mobile-web-app-title" content="HYDRAFLOW">
+<meta name="application-name" content="HYDRAFLOW">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>HYDRAFLOW — Privacy Policy &amp; Terms</title>
+<meta name="description" content="Privacy policy and terms of service for HYDRAFLOW, an independent irrigation engineering app.">
 <link rel="canonical" href="./">
 <style>
   :root{
@@ -21,12 +28,11 @@
   body{margin:0;background:var(--bg);color:var(--ink);
        font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
   a{color:var(--accent)}
-  .wrap{max-width:720px;margin:0 auto;padding:28px 22px 88px}
+  .wrap{max-width:720px;margin:0 auto;padding:calc(28px + env(safe-area-inset-top)) 22px calc(88px + env(safe-area-inset-bottom))}
 
   /* top bar */
   .bar{display:flex;align-items:center;gap:10px;padding:14px 0 26px;border-bottom:1px solid var(--line);margin-bottom:36px}
-  .mark{width:26px;height:26px;border-radius:7px;background:var(--accent);position:relative;flex:none}
-  .mark:after{content:"";position:absolute;inset:7px 6px;border-left:2px solid var(--bg);border-bottom:2px solid var(--bg);transform:skewX(-18deg)}
+  .mark{width:26px;height:26px;flex:none;color:var(--accent)}
   .brand{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
   .brand b{color:var(--ink);font-weight:600}
   .back{margin-left:auto;font-size:13px;text-decoration:none;color:var(--muted);border:1px solid var(--line);
@@ -83,15 +89,15 @@
 <div class="wrap">
 
   <div class="bar">
-    <div class="mark" aria-hidden="true"></div>
-    <div class="brand"><b>AXIOM Infra</b> · Irrigation Hydraulics</div>
+    <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12,2.6 C12,2.6 5.4,9.6 5.4,15.2 a6.6,6.6 0 0 0 13.2,0 C18.6,9.6 12,2.6 12,2.6 Z M2.4,13.5 h19.2 v1.6 h-19.2 Z"/></svg>
+    <div class="brand"><b>HYDRAFLOW</b> · Irrigation Engineering Tools</div>
     <a class="back" href="#" id="back">← All documents</a>
   </div>
 
   <!-- LANDING -->
   <section id="home">
     <h1>Legal documents</h1>
-    <p class="lede">Privacy policy and terms of service for the Irrigation Hydraulics Android app.
+    <p class="lede">Privacy policy and terms of service for the HYDRAFLOW Android app.
       The same text ships inside the app, so it can be read on site with no signal.</p>
 
     <div class="cards">
@@ -114,11 +120,11 @@
   <!-- PRIVACY -->
   <section class="doc" id="privacy">
     <h3>Privacy Policy</h3>
-    <p class="meta">AXIOM Infra — Irrigation Hydraulics · Last updated 17 December 2026</p>
+    <p class="meta">HYDRAFLOW — Irrigation Engineering Tools · Last updated 17 December 2026</p>
     <hr>
 
     <h2>What this app does with your data</h2>
-    <p>Irrigation Hydraulics calculates pipe friction loss, pressure at the worst head, precipitation
+    <p>HYDRAFLOW calculates pipe friction loss, pressure at the worst head, precipitation
       rates and emitter flows. Every calculation runs on your device. No calculation input, result,
       site name or note is transmitted to us or to anyone else.</p>
 
@@ -174,11 +180,11 @@
   <!-- TERMS -->
   <section class="doc" id="terms">
     <h3>Terms of Service</h3>
-    <p class="meta">AXIOM Infra — Irrigation Hydraulics · Last updated 17 December 2026</p>
+    <p class="meta">HYDRAFLOW — Irrigation Engineering Tools · Last updated 17 December 2026</p>
     <hr>
 
     <h2>1. What this software is</h2>
-    <p>Irrigation Hydraulics is a calculation aid for irrigation designers and installers. It
+    <p>HYDRAFLOW is a calculation aid for irrigation designers and installers. It
       implements published hydraulic relationships (Hazen-Williams friction loss, minor losses,
       precipitation rate, emitter discharge) using constants cited in the app.</p>
 
@@ -222,7 +228,7 @@
   </section>
 
   <footer>
-    AXIOM Infra · Irrigation Hydraulics · Google Play requires this page to be reachable without a
+    HYDRAFLOW · Irrigation Engineering Tools · Google Play requires this page to be reachable without a
     login. The same documents are bundled in the app and readable offline.
   </footer>
 </div>
@@ -239,10 +245,10 @@
     Object.keys(docs).forEach(function (k) { docs[k].classList.toggle("on", docs[k] === open); });
     home.style.display = open ? "none" : "";
     if (open) {
-      document.title = open.querySelector("h3").textContent + " — Irrigation Hydraulics";
+      document.title = open.querySelector("h3").textContent + " — HYDRAFLOW";
       window.scrollTo(0, 0);
     } else {
-      document.title = "Irrigation Hydraulics — Privacy Policy & Terms";
+      document.title = "HYDRAFLOW — Privacy Policy & Terms";
       window.scrollTo(0, 0);
     }
   }
